@@ -1,0 +1,5 @@
+# Dependencias opcionales: no son necesarias para el nivel mínimo.
+# La práctica obligatoria usa solo biblioteca estándar y no necesita red.
+pytest==8.3.4
+requests==2.34.2
+beautifulsoup4==4.15.0

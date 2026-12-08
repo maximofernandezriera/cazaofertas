@@ -1,0 +1,16 @@
+id;nombre;tienda;precio_actual;precio_anterior;disponible;url
+P01;Portátil Lenovo IdeaPad 5;TechShop;849,99 €;999,99 €;si;local/P01
+P02;Zapatillas Nike Air Zoom;SportMax;119,99 €;159,99 €;si;local/P02
+P03;Billete AVE Madrid-Valencia;TrenesYa;45,50 €;49,99 €;si;local/P03
+P04;Auriculares Sony WH-1000XM4;TechShop;999,00 €;999,00 €;si;local/P04
+P05;Nintendo Switch OLED;GameLand;499,00 €;699,00 €;no;local/P05
+P06;Teclado Keychron K2;TechShop;79,99 €;109,99 €;si;local/P06
+P07;Monitor LG UltraWide 29;TechShop;189,99 €;249,99 €;si;local/P07
+P08;Silla ergonómica ErgoPro;CasaOficina;129,99 €;129,99 €;si;local/P08
+P09;Smartphone Pixel 8a;MundoMóvil;409,00 €;499,00 €;no;local/P09
+P10;Cafetera DeLonghi Magnifica;HogarPlus;1.049,99 €;1.299,99 €;si;local/P10
+P11;Mochila Eastpak Padded;SportMax;39,99 €;59,99 €;si;local/P11
+P12;Televisor Samsung Crystal 55;ElectroHogar;549,00 €;649,00 €;si;local/P12
+P13;Libro Python desde cero;LibreríaBit;24,95 €;24,95 €;si;local/P13
+P14;Patinete Xiaomi Electric;MovilidadUrbana;279,00 €;399,00 €;si;local/P14
+P15;Altavoz JBL Flip 6;ElectroHogar;89,99 €;119,99 €;si;local/P15

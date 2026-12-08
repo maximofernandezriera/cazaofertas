@@ -1,0 +1,7 @@
+id;nombre;tienda;precio_actual;precio_anterior;disponible;url
+E01;Producto válido de control;TechShop;49,99 €;69,99 €;si;local/E01
+E02;Precio vacío;TechShop;;99,99 €;si;local/E02
+E03;Precio textual;TechShop;agotado;99,99 €;si;local/E03
+E04;Columnas incompletas;TechShop;29,99 €;39,99 €;si
+E05;Precio anterior cero;TechShop;10,00 €;0,00 €;si;local/E05
+E06;Disponibilidad desconocida;TechShop;10,00 €;20,00 €;quizás;local/E06
